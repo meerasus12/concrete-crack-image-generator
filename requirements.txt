@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision
+torchmetrics
+torch-fidelity
+matplotlib
+pillow
+numpy
+pandas
+gradio  # Phase 4 demo
