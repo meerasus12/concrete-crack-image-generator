@@ -1,4 +1,4 @@
-# \# Overcoming Exposure Bias in Diffusion Models with Input Perturbation (crack image generation)
+## Overcoming Exposure Bias in Diffusion Models with Input Perturbation (crack image generation)
 
 # 
 
