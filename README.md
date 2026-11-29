@@ -82,7 +82,8 @@
 
 # 
 
-# !\[Demo screenshot](app/demo\_screenshot.png)
+# !\<img width="1237" height="420" alt="demo_screenshot" src="https://github.com/user-attachments/assets/f1326225-a4b3-468b-b35f-1216c690aeb8" />
+(app/demo\_screenshot.png)
 
 # 
 
@@ -102,17 +103,16 @@
 
 # 
 
-# | Metric | What it is |
+# | Metric and  What it is |
 
-# | --- | --- |
 
-# | FID at 250 / 100 / 50 steps | Frechet Inception Distance of generated vs real crack images (lower is better). Uses a few thousand images, so compare runs with each other only, not with published numbers. |
+# | FID at 250 / 100 / 50 steps is the Frechet Inception Distance of generated vs real crack images (lower is better). Uses a few thousand images, so compare runs with each other only, not with published numbers. |
 
-# | Latency | Milliseconds per image at each sampling step count. Input perturbation only changes training, so latency should match the baseline. |
+# | Latency is the Milliseconds per image at each sampling step count. Input perturbation only changes training, so latency should match the baseline. |
 
-# | Exposure-bias gap | At each sampling step t: absolute difference between the mean squared predicted noise on generated inputs and on true forward-noised real images. If sampling inputs match training inputs this is near zero. |
+# | Exposure-bias gap is the At each sampling step t: absolute difference between the mean squared predicted noise on generated inputs and on true forward-noised real images. If sampling inputs match training inputs this is near zero. |
 
-# | Training time | Wall-clock minutes per run. |
+# | Training time is the Wall-clock minutes per run. |
 
 # 
 
